@@ -30,7 +30,7 @@ I enjoy discovering patterns in data, developing analytical solutions and explor
 | 🎓 Education | Bachelor of Computer Applications |
 | 🏛️ Institution | Jamal Mohamed College |
 | 🎯 Graduation | 2026 |
-| 📊 Academic Score | 86% |
+| 📊 Academic Score | 76% |
 | 💡 Interests | Data Analytics, BI, AI & ML |
 | 🌍 Location | Tamil Nadu, India |
 
