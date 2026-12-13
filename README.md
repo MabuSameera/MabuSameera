@@ -1,3 +1,5 @@
+&#x20;\<!-- MABU SAMEERA J | MIDNIGHT LUXURY GITHUB PROFILE -->
+
 \<div align="center">
 
 \<img src="[https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080B1A,45:17113B,100:062C3D&text=MABU%20SAMEERA&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Data%20Analytics%20%7C%20Business%20Intelligence%20%7C%20AI%20%26%20ML&descAlignY=60&descSize=15&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=220\&color=0:080B1A,45:17113B,100:062C3D\&text=MABU%20SAMEERA\&fontColor=FFFFFF\&fontSize=48\&fontAlignY=38\&desc=Data%20Analytics%20%7C%20Business%20Intelligence%20%7C%20AI%20%26%20ML\&descAlignY=60\&descSize=15\&animation=fadeIn)" width="100%" />
@@ -252,4 +254,4 @@ I'm always interested in:
 
 \</div>
 
-
+\<!-- END OF PROFILE README -->
