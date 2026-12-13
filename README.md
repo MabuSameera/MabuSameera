@@ -1,293 +1,255 @@
 \<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=venom&height=240&color=0:090B1A,45:24144B,100:087E9B&text=MABU%20SAMEERA&fontColor=FFFFFF&fontSize=52&fontAlignY=42&desc=DATA%20%7C%20TECHNOLOGY%20%7C%20INNOVATION&descAlignY=62&animation=fadeIn&stroke=8B5CF6&strokeWidth=1](https://capsule-render.vercel.app/api?type=venom\&height=240\&color=0:090B1A,45:24144B,100:087E9B\&text=MABU%20SAMEERA\&fontColor=FFFFFF\&fontSize=52\&fontAlignY=42\&desc=DATA%20%7C%20TECHNOLOGY%20%7C%20INNOVATION\&descAlignY=62\&animation=fadeIn\&stroke=8B5CF6\&strokeWidth=1)" width="100%" alt="Mabu Sameera - Portfolio Banner" />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080B1A,45:17113B,100:062C3D&text=MABU%20SAMEERA&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Data%20Analytics%20%7C%20Business%20Intelligence%20%7C%20AI%20%26%20ML&descAlignY=60&descSize=15&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=220\&color=0:080B1A,45:17113B,100:062C3D\&text=MABU%20SAMEERA\&fontColor=FFFFFF\&fontSize=48\&fontAlignY=38\&desc=Data%20Analytics%20%7C%20Business%20Intelligence%20%7C%20AI%20%26%20ML\&descAlignY=60\&descSize=15\&animation=fadeIn)" width="100%" />
 
 \<br/>
 
-# MABU SAMEERA J.
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=8B7CFF&center=true&vCenter=true&width=700&lines=Turning+Data+Into+Insights+%E2%9C%A8;Building+Meaningful+Digital+Solutions+%F0%9F%92%BB;Exploring+AI+%26+Machine+Learning+%F0%9F%A4%96;Learning.+Building.+Growing.+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=19\&duration=3000\&pause=900\&color=8B7CFF\&center=true\&vCenter=true\&width=700\&lines=Turning+Data+Into+Insights+%E2%9C%A8;Building+Meaningful+Digital+Solutions+%F0%9F%92%BB;Exploring+AI+%26+Machine+Learning+%F0%9F%A4%96;Learning.+Building.+Growing.+%F0%9F%9A%80)" />
 
-### Aspiring Data Analyst · AI & ML Enthusiast · Technology Explorer
+\<br/>\<br/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Turning+Data+Into+Meaningful+Insights;Exploring+Artificial+Intelligence;Building+Practical+Technology+Solutions;Learning+Today.+Innovating+Tomorrow](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=17\&duration=2800\&pause=900\&color=A78BFA\&center=true\&vCenter=true\&width=650\&lines=Turning+Data+Into+Meaningful+Insights;Exploring+Artificial+Intelligence;Building+Practical+Technology+Solutions;Learning+Today.+Innovating+Tomorrow)." alt="Typing animation" />
-
-\<br/>
-
-\<a href="[https://github.com/MabuSameera](https://github.com/MabuSameera)">
-\<img src="[https://img.shields.io/badge/GitHub-Portfolio-171923?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Portfolio-171923?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
 \<a href="[https://www.linkedin.com/in/mabusameera/](https://www.linkedin.com/in/mabusameera/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
 \</a>
 \<a href="mailto\:mabusameera.official\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Contact-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-8B5CF6?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/EMAIL-Contact-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-Contact-8B5CF6?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
+\<a href="[https://github.com/MabuSameera](https://github.com/MabuSameera)">
+\<img src="[https://img.shields.io/badge/GITHUB-Follow-171717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-Follow-171717?style=for-the-badge\&logo=github\&logoColor=white)" />
 \</a>
 
-\<img src="[https://komarev.com/ghpvc/?username=MabuSameera&style=flat-square&color=8B5CF6&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=MabuSameera\&style=flat-square\&color=8B5CF6\&label=PROFILE+VISITORS)" />
+\<br/>\<br/>
+
+\<img src="[https://komarev.com/ghpvc/?username=MabuSameera&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge](https://komarev.com/ghpvc/?username=MabuSameera\&label=PROFILE+VIEWS\&color=8B5CF6\&style=for-the-badge)" />
 
 \</div>
 
 ---
 
-\<div align="center">
+## ✦ ABOUT ME
 
-## ◈ THE PERSON BEHIND THE CODE
+\<img align="right" width="270" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=MabuSameera&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B1A&title_color=8B7CFF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=MabuSameera\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=080B1A\&title_color=8B7CFF\&text_color=FFFFFF)" />
 
-*Curiosity drives me. Data inspires me. Technology empowers me.*
+Hello! I'm **Mabu Sameera J**, a Computer Applications graduate passionate about transforming data into meaningful insights and building innovative digital solutions.
 
-\</div>
-
-Hello! I'm **Mabu Sameera J.**, a Computer Applications graduate from India with a passion for understanding data, exploring emerging technologies, and developing meaningful digital solutions.
-
-I enjoy transforming raw information into insights, creating visual representations of data, and exploring how analytical thinking can solve real-world problems.
-
-My journey brings together three areas I genuinely enjoy:
-
-|          DATA         |       TECHNOLOGY      |     INNOVATION    |
-| :-------------------: | :-------------------: | :---------------: |
-|  Analytics & Insights | AI & Machine Learning | Digital Solutions |
-| Business Intelligence |      Programming      | Creative Thinking |
-|   Data Visualization  |      Development      |  Problem Solving  |
+I enjoy exploring the intersection of **Data Analytics, Business Intelligence, Artificial Intelligence and Technology.**
 
 - 🎓 BCA Graduate — 2026
-- 📊 Academic Performance — 86%
-- 🏛️ Jamal Mohamed College, Bharathidasan University
-- 📍 Tiruchirappalli, Tamil Nadu, India
-- 🎯 Career Interest — Data Analyst & Business Intelligence
-- 🤖 Exploring Artificial Intelligence and Machine Learning
-- 🚀 Co-building M&S Innovation Technologies
-- 🌱 Focused on continuous learning and practical development
+- 📊 Interested in Data Analytics & Business Intelligence
+- 🤖 Exploring Artificial Intelligence & Machine Learning
+- 💻 Building practical projects and improving technical skills
+- 🌱 Continuously learning and developing professionally
+- 🤝 Open to collaborations, opportunities and new challenges
+
+**My goal:** To combine analytical thinking, creativity and technology to solve real-world problems.
+
+\<br clear="right"/>
 
 ---
 
-\<div align="center">
+## ✦ EDUCATION
 
-## ◈ MY TECHNOLOGY UNIVERSE
+\<table>
+\<tr>
+\<td width="75%">
 
-*Tools, technologies and concepts I'm exploring and working with.*
+**Bachelor of Computer Applications (BCA)**
 
-\</div>
+Jamal Mohamed College
+Bharathidasan University
 
-### Programming Languages
+\</td>
+\<td align="center">
+
+**86%**
+
+\<sub>2026\</sub>
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## ✦ TECHNICAL TOOLKIT
+
+### Programming & Development
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=python,java,c](https://skillicons.dev/icons?i=python,java,c)" alt="Programming languages" />
+\<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)"/>
 \</p>
 
 ### Data Analytics & Visualization
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" alt="MySQL" />
-\<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />
-\<img src="[https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>
+\<img src="[https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
 \</p>
 
-### Development & Tools
+### Tools & Platforms
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,react,git,github,vscode](https://skillicons.dev/icons?i=html,css,react,git,github,vscode)" alt="Development tools" />
+\<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>
 \</p>
 
 ---
 
-\<div align="center">
+## ✦ FEATURED PROJECTS
 
-## ◈ SELECTED WORKS
+### 01 | Superstore Sales & Profit Analysis
 
-*Every project is an opportunity to learn, experiment and create something meaningful.*
+**Tools:** Microsoft Excel · Data Analysis · Data Visualization
 
-\</div>
+- Analyzed a retail dataset containing 9,995 records.
+- Explored sales, profit and product-category performance.
+- Identified Technology as the highest-sales category.
+- Evaluated profitability across different product segments.
 
-### 01 — SUPERSTORE SALES & PROFITABILITY ANALYSIS
+### 02 | Industrial Telemetry Analysis
 
-\<img src="[https://img.shields.io/badge/DOMAIN-RETAIL_ANALYTICS-8B5CF6?style=flat-square](https://img.shields.io/badge/DOMAIN-RETAIL_ANALYTICS-8B5CF6?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/TOOL-EXCEL-217346?style=flat-square](https://img.shields.io/badge/TOOL-EXCEL-217346?style=flat-square)" />
+**Tools:** Tableau · Data Visualization · Analytics
 
-An exploratory analysis of retail transaction data to understand sales performance, profitability and product category trends.
+- Explored industrial machine telemetry data.
+- Analyzed machine health across four factories.
+- Identified patterns in unhealthy machine readings.
+- Presented findings through data visualization.
 
-**Dataset insights**
+### 03 | Online Retail Analytics
 
-| Metric           |       Result |
-| ---------------- | -----------: |
-| Total Records    |        9,995 |
-| Total Sales      | 2,297,200.86 |
-| Total Profit     |   286,397.02 |
-| Technology Sales |   836,154.03 |
-| Furniture Profit |    18,451.27 |
+**Tools:** Power BI · Tableau · Data Analytics
 
-**Key exploration**
+- Explored online retail business performance.
+- Analyzed sales trends and customer-related metrics.
+- Developed visual insights to support business decisions.
 
-- Sales and profit performance.
-- Product category comparison.
-- Customer segment analysis.
-- Revenue and profitability patterns.
+### 04 | Customer Retention & Revenue Analytics
 
-### 02 — DAIKIBO INDUSTRIAL TELEMETRY ANALYSIS
+**Tools:** Python · Jupyter Notebook · MySQL · SQL
 
-\<img src="[https://img.shields.io/badge/DOMAIN-OPERATIONAL_ANALYTICS-8B5CF6?style=flat-square](https://img.shields.io/badge/DOMAIN-OPERATIONAL_ANALYTICS-8B5CF6?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/TOOL-TABLEAU-E97627?style=flat-square](https://img.shields.io/badge/TOOL-TABLEAU-E97627?style=flat-square)" />
+- Working on a customer analytics project.
+- Exploring customer retention and revenue patterns.
+- Using SQL and Python for data exploration.
+- Building an analytical workflow for business insights.
 
-An industrial telemetry analysis exploring machine health and operational performance across four factories.
+### 05 | Virtual E-Card Designer
 
-**Project focus**
+**Tools:** React.js · HTML · CSS
 
-- Industrial equipment monitoring.
-- Factory-level operational analysis.
-- Equipment health exploration.
-- Data visualization and reporting.
-
-### 03 — ONLINE RETAIL BUSINESS ANALYTICS
-
-\<img src="[https://img.shields.io/badge/DOMAIN-BUSINESS_INTELLIGENCE-8B5CF6?style=flat-square](https://img.shields.io/badge/DOMAIN-BUSINESS_INTELLIGENCE-8B5CF6?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/TOOLS-EXCEL%20%7C%20TABLEAU-217346?style=flat-square](https://img.shields.io/badge/TOOLS-EXCEL%20%7C%20TABLEAU-217346?style=flat-square)" />
-
-An analytical project focused on understanding online retail performance from business and customer perspectives.
-
-**Project focus**
-
-- Revenue and sales trends.
-- Product performance.
-- Customer purchasing behaviour.
-- CEO and CMO-oriented business insights.
-
-### 04 — CUSTOMER RETENTION & REVENUE ANALYTICS
-
-\<img src="[https://img.shields.io/badge/DOMAIN-CUSTOMER_ANALYTICS-8B5CF6?style=flat-square](https://img.shields.io/badge/DOMAIN-CUSTOMER_ANALYTICS-8B5CF6?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/TOOLS-PYTHON%20%7C%20MYSQL-4479A1?style=flat-square](https://img.shields.io/badge/TOOLS-PYTHON%20%7C%20MYSQL-4479A1?style=flat-square)" />
-
-An ongoing analytical project focused on understanding customer churn, retention behaviour and revenue patterns.
-
-**Technology stack**
-
-- Python and Jupyter Notebook.
-- MySQL and SQL.
-- Data exploration and analysis.
-- Customer retention insights.
-
-\<sub>Project status: In progress.\</sub>
-
-### 05 — VIRTUAL E-CARD DESIGNER
-
-\<img src="[https://img.shields.io/badge/DOMAIN-FRONTEND_DEVELOPMENT-8B5CF6?style=flat-square](https://img.shields.io/badge/DOMAIN-FRONTEND_DEVELOPMENT-8B5CF6?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/TOOL-REACT.JS-61DAFB?style=flat-square](https://img.shields.io/badge/TOOL-REACT.JS-61DAFB?style=flat-square)" />
-
-A frontend development internship project involving a virtual e-card designer application.
-
-**Experience gained**
-
-- React.js development.
-- User interface implementation.
-- Frontend application development.
-- Practical development collaboration.
-
-\<sub>LiveWire Internship — Completed February 2025.\</sub>
+- Developed a virtual e-card designing application during an internship.
+- Worked on front-end interface development.
+- Internship completed in February 2025.
 
 ---
 
-\<div align="center">
+## ✦ CERTIFICATIONS & LEARNING
 
-## ◈ EDUCATION & CERTIFICATIONS
-
-\</div>
-
-**Education**
-
-Bachelor of Computer Applications (BCA)
-Jamal Mohamed College · Bharathidasan University · 2026
-
-**Professional Learning & Certifications**
-
-- Cisco — Data Analytics Essentials
 - Tata — Data Analytics Job Simulation
-- Tata — Generative AI Learning
-- Tata iON — Communication Skills
-- Tata iON — Master Data Management
+- Tata — Generative AI
+- Tata — Communication
 - Deloitte — Data Analytics Job Simulation
+- Cisco — Data Analytics Essentials
 - Microsoft Learn — Learning Achievement
+- MongoDB — Basics
+- Tata iON — Master Data Management
 
 ---
 
-\<div align="center">
+## ✦ CURRENT FOCUS
 
-## ◈ BEYOND THE SCREEN
+\<table>
+\<tr>
+\<td width="50%">
 
-### M&S INNOVATION TECHNOLOGIES
+**📊 Data Analytics**
 
-*Innovating Today. Building Tomorrow.*
+- Advanced Excel
+- SQL
+- Python for Analytics
+- Power BI
+- Tableau
 
-\</div>
+\</td>
+\<td width="50%">
 
-I am also co-building **M&S Innovation Technologies**, an emerging IT services and digital solutions venture.
+**🤖 Emerging Technologies**
 
-Our interests include:
+- Artificial Intelligence
+- Machine Learning
+- Generative AI
+- Automation
+- Digital Solutions
 
-- Web and application development.
-- UI/UX design.
-- Artificial Intelligence and Machine Learning.
-- Business automation.
-- Digital solutions and IT services.
-
-\<a href="[https://github.com/msinnovationtechnologies-crypto](https://github.com/msinnovationtechnologies-crypto)">
-\<img src="[https://img.shields.io/badge/Explore-M%26S_Innovation_Technologies-8B5CF6?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore-M%26S_Innovation_Technologies-8B5CF6?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-
----
-
-\<div align="center">
-
-## ◈ MY LEARNING ROADMAP
-
-\</div>
-
-| Focus Area | Current Direction                     |
-| ---------- | ------------------------------------- |
-| Python     | Data analysis and programming         |
-| SQL        | Querying and database management      |
-| Excel      | Data cleaning and analysis            |
-| Power BI   | Interactive dashboards and DAX        |
-| Statistics | Analytical foundations                |
-| AI & ML    | Exploring intelligent systems         |
-| GitHub     | Project development and documentation |
+\</td>
+\</tr>
+\</table>
 
 ---
 
-\<div align="center">
-
-## ◈ GITHUB PERFORMANCE
-
-*Consistency, contribution and continuous improvement.*
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=MabuSameera&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090B1A&title_color=A78BFA&icon_color=67E8F9&text_color=CBD5E1](https://github-readme-stats.vercel.app/api?username=MabuSameera\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=090B1A\&title_color=A78BFA\&icon_color=67E8F9\&text_color=CBD5E1)" alt="GitHub statistics" />
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=MabuSameera&layout=compact&theme=tokyonight&hide_border=true&bg_color=090B1A&title_color=A78BFA&text_color=CBD5E1](https://github-readme-stats.vercel.app/api/top-langs/?username=MabuSameera\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=090B1A\&title_color=A78BFA\&text_color=CBD5E1)" alt="Top languages" />
-
-\<img width="75%" src="[https://streak-stats.demolab.com?user=MabuSameera&theme=tokyonight&hide_border=true&background=090B1A&ring=A78BFA&fire=67E8F9&currStreakLabel=A78BFA](https://streak-stats.demolab.com?user=MabuSameera\&theme=tokyonight\&hide_border=true\&background=090B1A\&ring=A78BFA\&fire=67E8F9\&currStreakLabel=A78BFA)" alt="GitHub streak" />
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=MabuSameera&bg_color=090B1A&color=A78BFA&line=67E8F9&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=MabuSameera\&bg_color=090B1A\&color=A78BFA\&line=67E8F9\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" alt="Contribution activity graph" />
-
-\</div>
-
----
+## ✦ GITHUB STATISTICS
 
 \<div align="center">
 
-## ◈ LET'S BUILD SOMETHING MEANINGFUL
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=MabuSameera&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B1A&title_color=8B7CFF&icon_color=00D9FF&text_color=FFFFFF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=MabuSameera\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=080B1A\&title_color=8B7CFF\&icon_color=00D9FF\&text_color=FFFFFF\&rank_icon=github)" />
 
-I'm open to connecting with professionals, exploring opportunities, collaborating on projects and learning from the technology community.
-
-\<br/>
-
-\<a href="[https://www.linkedin.com/in/mabusameera/](https://www.linkedin.com/in/mabusameera/)"> \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="[https://github.com/MabuSameera](https://github.com/MabuSameera)"> \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="mailto\:mabusameera.official\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-8B5CF6?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=MabuSameera&theme=tokyonight&hide_border=true&background=080B1A&ring=8B7CFF&fire=00D9FF&currStreakLabel=FFFFFF](https://github-readme-streak-stats.herokuapp.com/?user=MabuSameera\&theme=tokyonight\&hide_border=true\&background=080B1A\&ring=8B7CFF\&fire=00D9FF\&currStreakLabel=FFFFFF)" />
 
 \<br/>\<br/>
 
-### THINK DEEPER. ANALYSE SMARTER. CREATE BETTER.
-
-*Building knowledge today. Creating possibilities for tomorrow.*
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090B1A,50:24144B,100:087E9B&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:090B1A,50:24144B,100:087E9B\&height=120\&section=footer)" width="100%" alt="Portfolio footer" />
+\<img width="90%" src="[https://github-readme-activity-graph.vercel.app/graph?username=MabuSameera&bg_color=080B1A&color=FFFFFF&line=8B7CFF&point=00D9FF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=MabuSameera\&bg_color=080B1A\&color=FFFFFF\&line=8B7CFF\&point=00D9FF\&area=true\&hide_border=true)" />
 
 \</div>
+
+---
+
+## ✦ BEYOND THE CODE
+
+I believe growth comes from curiosity, consistency and the courage to build something new.
+
+I'm always interested in:
+
+- Exploring new technologies
+- Learning through practical projects
+- Creative problem-solving
+- Building meaningful digital experiences
+- Collaborating with ambitious people
+
+---
+
+## ✦ LET'S CONNECT
+
+\<div align="center">
+
+**Have an idea, opportunity or project in mind? Let's connect and create something meaningful.**
+
+\<br/>
+
+\<a href="[https://www.linkedin.com/in/mabusameera/](https://www.linkedin.com/in/mabusameera/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/> \</a>
+
+\<a href="mailto\:mabusameera.official\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Say_Hello-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Say_Hello-8B5CF6?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+
+\<a href="[https://github.com/MabuSameera](https://github.com/MabuSameera)">
+\<img src="[https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+
+\<br/>\<br/>
+
+### ✧ LEARN · BUILD · INNOVATE · REPEAT ✧
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=120&color=0:062C3D,50:17113B,100:080B1A&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=120\&color=0:062C3D,50:17113B,100:080B1A\&section=footer)" width="100%"/>
+
+\</div>
+
+
