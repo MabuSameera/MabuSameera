@@ -1,294 +1,194 @@
 
 <div align="center">
 
-<img src="./banner.png" width="100%" alt="Mabu Sameera Portfolio Banner"/>
+# MABU SAMEERA J
+
+### DATA ANALYTICS · BUSINESS INTELLIGENCE · AI & MACHINE LEARNING
+
+**Turning Data Into Insights. Building Ideas Into Reality.**
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=800&color=9B8CFF&center=true&vCenter=true&width=750&lines=DATA+ANALYTICS+%7C+BUSINESS+INTELLIGENCE;ARTIFICIAL+INTELLIGENCE+%26+MACHINE+LEARNING;TURNING+DATA+INTO+INSIGHTS;LEARN.+BUILD.+INNOVATE.+REPEAT." alt="Typing SVG"/>
+`ANALYZE` &nbsp; ✦ &nbsp; `INNOVATE` &nbsp; ✦ &nbsp; `CREATE`
 
-<br/><br/>
+<br/>
 
-<a href="https://www.linkedin.com/in/mabusameera/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:mabusameera.official@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/MabuSameera"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=MabuSameera&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS"/>
+[LinkedIn](https://www.linkedin.com/in/mabusameera/) &nbsp; • &nbsp; [GitHub](https://github.com/MabuSameera) &nbsp; • &nbsp; [Email](mailto:mabusameera.official@gmail.com)
 
 </div>
 
 ---
 
-<h2 align="center">🌌 ABOUT ME</h2>
+## 01 — ABOUT ME
 
-<table>
-<tr>
-<td width="65%" valign="top">
+Hello! I'm **Mabu Sameera J**, a Bachelor of Computer Applications graduate with a strong interest in technology, data analytics and innovation.
 
-### Hello, I'm Mabu Sameera J 👋
+I enjoy discovering patterns in data, developing analytical solutions and exploring technologies that solve real-world problems.
 
-A BCA graduate passionate about technology, analytics and innovation.
+| PROFILE | DETAILS |
+|:---|:---|
+| 🎓 Education | Bachelor of Computer Applications |
+| 🏛️ Institution | Jamal Mohamed College |
+| 🎯 Graduation | 2026 |
+| 📊 Academic Score | 86% |
+| 💡 Interests | Data Analytics, BI, AI & ML |
+| 🌍 Location | Tamil Nadu, India |
 
-I enjoy transforming raw data into meaningful insights, exploring intelligent technologies and developing practical digital solutions.
+**My Mission**
 
-- 🎓 BCA Graduate — 2026
-- 📊 Data Analytics & Business Intelligence
-- 🤖 Artificial Intelligence & Machine Learning
-- 💻 Technology and Application Development
-- 🌱 Continuous Learning & Professional Growth
-- 🤝 Open to Collaborations and Opportunities
-
-**My Vision:** To combine analytical thinking and technology to create meaningful solutions.
-
-</td>
-<td width="35%" align="center" valign="middle">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MabuSameera&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B1A&title_color=9B8CFF&text_color=FFFFFF" width="100%" alt="Top Languages"/>
-
-</td>
-</tr>
-</table>
+To continuously learn, build practical solutions and grow into a technology professional who creates meaningful impact.
 
 ---
 
-<h2 align="center">💻 TECHNICAL SKILLS</h2>
+## 02 — TECHNICAL EXPERTISE
 
-<h3 align="center">Programming & Development</h3>
+### 💻 Programming & Development
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,java,c,html,css,react&theme=dark" alt="Programming Skills"/>
-</p>
+`Python` `Java` `C` `HTML5` `CSS3` `React.js`
 
-<h3 align="center">Data Analytics & Visualization</h3>
+### 📊 Data Analytics & Visualization
 
-<p align="center">
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-</p>
+`Microsoft Excel` `SQL` `MySQL` `Power BI` `Tableau` `Pandas` `NumPy`
 
-<h3 align="center">Tools & Platforms</h3>
+### ⚙️ Tools & Platforms
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter,mysql&theme=dark" alt="Tools"/>
-</p>
+`Git` `GitHub` `VS Code` `Jupyter Notebook`
+
+### 🤖 Areas of Interest
+
+`Artificial Intelligence` `Machine Learning` `Generative AI` `Business Intelligence` `Automation`
 
 ---
 
-<h2 align="center">🎓 EDUCATION</h2>
+## 03 — FEATURED PROJECTS
 
-<table>
-<tr>
-<td width="75%">
+### 01. SUPERSTORE SALES & PROFIT ANALYSIS
 
-### Bachelor of Computer Applications
+**Technology:** Microsoft Excel · Data Analytics
 
-**Jamal Mohamed College**
-
-Bharathidasan University
-
-</td>
-<td align="center">
-
-# 86%
-
-**2026**
-
-</td>
-</tr>
-</table>
-
----
-
-<h2 align="center">🚀 FEATURED PROJECTS</h2>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>📊 01. Superstore Sales Analysis</h3>
-
-**Microsoft Excel | Data Analytics**
-
-- Analyzed 9,995 retail records.
+- Analyzed a retail dataset containing 9,995 records.
 - Explored sales and profit performance.
-- Compared product categories.
+- Compared product category performance.
 - Identified Technology as the highest-sales category.
 
-</td>
-<td width="50%" valign="top">
+### 02. INDUSTRIAL TELEMETRY ANALYSIS
 
-<h3>🏭 02. Industrial Telemetry</h3>
+**Technology:** Tableau · Data Visualization
 
-**Tableau | Data Visualization**
+- Analyzed industrial telemetry data from four factories.
+- Explored machine health and operational performance.
+- Identified unhealthy machine reading patterns.
+- Presented findings through data visualization.
 
-- Analyzed telemetry data from four factories.
-- Explored machine health.
-- Identified unhealthy machine patterns.
-- Presented findings visually.
+### 03. ONLINE RETAIL ANALYTICS
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+**Technology:** Power BI · Tableau
 
-<h3>🛒 03. Online Retail Analytics</h3>
+- Explored online retail business performance.
+- Analyzed sales trends and customer-related metrics.
+- Developed visual insights for business decisions.
 
-**Power BI | Tableau**
+### 04. CUSTOMER RETENTION & REVENUE ANALYTICS
 
-- Explored online retail performance.
-- Analyzed sales trends.
-- Examined customer-related metrics.
-- Developed business insights.
-
-</td>
-<td width="50%" valign="top">
-
-<h3>👥 04. Customer Retention Analytics</h3>
-
-**Python | Jupyter | MySQL | SQL**
+**Technology:** Python · Jupyter Notebook · MySQL · SQL
 
 - Developing a customer analytics project.
-- Exploring retention and revenue patterns.
-- Performing data exploration.
-- Building an analytical workflow.
+- Exploring customer retention and revenue patterns.
+- Performing data exploration using SQL and Python.
+- Building an analytical workflow for business insights.
 
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+### 05. VIRTUAL E-CARD DESIGNER
 
-<h3>💌 05. Virtual E-Card Designer</h3>
-
-**React.js | HTML | CSS**
+**Technology:** React.js · HTML · CSS
 
 - Developed a virtual e-card designing application.
 - Worked on front-end interface development.
 - Completed during an internship in February 2025.
 
-</td>
-</tr>
-</table>
+---
+
+## 04 — CERTIFICATIONS & LEARNING
+
+- Tata — Data Analytics Job Simulation
+- Tata — Generative AI
+- Tata — Communication
+- Deloitte — Data Analytics Job Simulation
+- Cisco — Data Analytics Essentials
+- Microsoft Learn — Learning Achievement
+- MongoDB — Basics
+- Tata iON — Master Data Management
 
 ---
 
-<h2 align="center">🏆 CERTIFICATIONS & LEARNING</h2>
+## 05 — CURRENT LEARNING JOURNEY
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-- 🥇 Tata — Data Analytics Job Simulation
-- 🥇 Tata — Generative AI
-- 🥇 Tata — Communication
-- 🥇 Deloitte — Data Analytics Job Simulation
-
-</td>
-<td width="50%" valign="top">
-
-- 🥇 Cisco — Data Analytics Essentials
-- 🥇 Microsoft Learn — Learning Achievement
-- 🥇 MongoDB — Basics
-- 🥇 Tata iON — Master Data Management
-
-</td>
-</tr>
-</table>
+| DATA & ANALYTICS | EMERGING TECHNOLOGIES |
+|:---|:---|
+| Advanced Excel | Artificial Intelligence |
+| SQL & MySQL | Machine Learning |
+| Python for Analytics | Generative AI |
+| Power BI | Automation |
+| Tableau | Digital Solutions |
+| Data Visualization | Application Development |
 
 ---
 
-<h2 align="center">🎯 CURRENT FOCUS</h2>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 📊 Data Analytics
-
-- Advanced Excel
-- SQL & MySQL
-- Python for Analytics
-- Power BI
-- Tableau
-- Data Visualization
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 Emerging Technologies
-
-- Artificial Intelligence
-- Machine Learning
-- Generative AI
-- Automation
-- Digital Solutions
-- Application Development
-
-</td>
-</tr>
-</table>
-
----
-
-<h2 align="center">📈 GITHUB STATISTICS</h2>
+## 06 — PROFESSIONAL INITIATIVE
 
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MabuSameera&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B1A&title_color=9B8CFF&icon_color=00D9FF&text_color=FFFFFF&rank_icon=github" alt="GitHub Stats"/>
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=MabuSameera&theme=tokyonight&hide_border=true&background=080B1A&ring=9B8CFF&fire=00D9FF&currStreakLabel=FFFFFF" alt="GitHub Streak"/>
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=MabuSameera&bg_color=080B1A&color=FFFFFF&line=9B8CFF&point=00D9FF&area=true&hide_border=true" alt="Contribution Graph"/>
-
-</div>
-
----
-
-<h2 align="center">💼 ORGANIZATIONAL INITIATIVE</h2>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/M%26S-INNOVATION_TECHNOLOGIES-8B5CF6?style=for-the-badge" alt="M&S Innovation Technologies"/>
 
 ### M&S INNOVATION TECHNOLOGIES
 
-**Innovating Today. Building Tomorrow.**
+**INNOVATING TODAY. BUILDING TOMORROW.**
 
 An emerging IT services and digital solutions initiative.
 
-`Web Development` · `Application Development` · `UI/UX` · `AI/ML` · `Automation`
+`WEB DEVELOPMENT` · `APPLICATION DEVELOPMENT` · `UI/UX` · `AI/ML` · `AUTOMATION`
 
-<a href="https://github.com/msinnovationtechnologies-crypto">
-<img src="https://img.shields.io/badge/Visit_Organization-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[Explore Our GitHub Organization](https://github.com/msinnovationtechnologies-crypto)
 
 </div>
 
 ---
 
-<h2 align="center">🤝 LET'S CONNECT</h2>
+## 07 — GITHUB STATISTICS
 
 <div align="center">
 
-**Have an opportunity, idea or project in mind? Let's connect and create something meaningful.**
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MabuSameera&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/MabuSameera)
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=MabuSameera&theme=tokyonight&hide_border=true)](https://github.com/MabuSameera)
+
+</div>
+
+---
+
+## 08 — BEYOND TECHNOLOGY
+
+I believe meaningful growth comes from curiosity, consistency and creativity.
+
+- Exploring new technologies.
+- Learning through practical projects.
+- Analytical thinking and problem-solving.
+- Creative digital experiences.
+- Collaborating with innovative people.
+
+---
+
+## 09 — LET'S CONNECT
+
+<div align="center">
+
+### HAVE AN IDEA? LET'S BUILD SOMETHING MEANINGFUL.
+
+[LinkedIn](https://www.linkedin.com/in/mabusameera/)  
+[GitHub](https://github.com/MabuSameera)  
+[Email](mailto:mabusameera.official@gmail.com)
 
 <br/>
 
-<a href="https://www.linkedin.com/in/mabusameera/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:mabusameera.official@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/MabuSameera"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+**LEARN. BUILD. INNOVATE. REPEAT.**
 
-<br/><br/>
-
-### ✨ LEARN · BUILD · INNOVATE · REPEAT ✨
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:062C3D,50:17113B,100:080B1A&section=footer" width="100%" alt="Footer"/>
+*Thank you for visiting my profile!*
 
 </div>
