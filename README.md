@@ -1,281 +1,240 @@
+
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="light.svg">
-  <img src="dark.svg" alt="Mabu Sameera — Data Analyst" width="100%">
-</picture>
+# Hi there, I'm Mabu Sameera J! 👋
 
-<br/><br/>
+### Aspiring Data Analyst | AI & ML Enthusiast | BCA Graduate
 
-<a href="https://linkedin.com/in/mabusameera">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Turning+raw+data+into+decisions;500K%2B+records+analyzed+across+4+dashboards;SQL+%C2%B7+Python+%C2%B7+Power+BI+%C2%B7+Tableau;Seeking+an+Entry-Level+Data+Analyst+role" alt="Typing SVG" />
-</a>
+*Turning data into insights, ideas into solutions, and learning into impact.*
 
-<br/><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=8B7CFF&center=true&vCenter=true&width=650&lines=Aspiring+Data+Analyst;Exploring+Artificial+Intelligence+%26+ML;Building+Data-Driven+Projects;Learning+%2C+Creating+%26+Growing" alt="Typing SVG" />
 
-![Profile Views](https://komarev.com/ghpvc/?username=MabuSameera&label=PROFILE+VIEWS&color=1a1b27&style=for-the-badge&labelColor=7aa2f7)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-1a1b27?style=for-the-badge&logo=linkedin&logoColor=7aa2f7&labelColor=1a1b27)](https://linkedin.com/in/mabusameera)
-[![Gmail](https://img.shields.io/badge/EMAIL-CONTACT-1a1b27?style=for-the-badge&logo=gmail&logoColor=bb9af7&labelColor=1a1b27)](mailto:mabusameera.official@gmail.com)
-[![GitHub](https://img.shields.io/badge/GITHUB-FOLLOW-1a1b27?style=for-the-badge&logo=github&logoColor=9ece6a&labelColor=1a1b27)](https://github.com/MabuSameera)
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,50:7aa2f7,100:1a1b27&height=3&width=1000" width="100%"/>
+[![GitHub](https://img.shields.io/badge/GitHub-MabuSameera-181717?style=for-the-badge&logo=github)](https://github.com/MabuSameera)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mabusameera.official@gmail.com)
+[![Profile Views](https://komarev.com/ghpvc/?username=MabuSameera&style=for-the-badge&color=8B7CFF)](https://github.com/MabuSameera)
 
 </div>
 
-<br/>
+---
 
-## 🚀 About Me
+## 👩🏻‍💻 About Me
 
-```yaml
-data Analyst:
-  name: "Mabu Sameera J"
-  role: "Aspiring Data Analyst"
-  education: "BCA, Jamal Mohamed College (2023 – 2026) · Aggregate: 86%"
-  location: "Trichy, Tamil Nadu, India"
-  focus: ["SQL", "Python", "Power BI", "Tableau", "Business Analytics"]
-  philosophy: "Every dataset has a decision hiding inside it — my job is to find it, prove it, and visualize it."
-  currently: "Sharpening SQL window functions, DAX, and end-to-end BI storytelling"
-  looking_for: "Entry-level Data Analyst opportunities"
-```
+Hello! I'm **Mabu Sameera J**, a Bachelor of Computer Applications (BCA) graduate passionate about Data Analytics, Artificial Intelligence, Machine Learning, and technology-driven problem solving.
 
-- 🎓 **Education:** Bachelor of Computer Applications (BCA) — Jamal Mohamed College, 2023–2026, **86% aggregate**
-- 🔍 **Specialization:** Data cleaning & transformation, exploratory data analysis (EDA), multi-table SQL, interactive BI dashboarding
-- 🧠 **Engineering mindset:** Data-first, evidence-driven — every dashboard I build ends in a specific, quantified business recommendation, not just a chart
-- 📊 **Scale I've worked with:** Datasets exceeding **500,000+ records** across retail, HR, and e-commerce domains
-- 🌱 **Career goal:** Land an entry-level Data Analyst role where I can turn messy operational data into dashboards that leadership actually acts on
+I enjoy exploring data, discovering meaningful patterns, building analytical dashboards, and transforming complex information into understandable business insights.
 
-<br/>
+My goal is to combine technical knowledge, analytical thinking, and creativity to develop solutions that make a real difference.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,50:7aa2f7,100:1a1b27&height=2&width=1000" width="100%"/>
+- 🎓 **Education:** Bachelor of Computer Applications (BCA)
+- 🏛️ **College:** Jamal Mohamed College, Bharathidasan University
+- 📊 **Academic Achievement:** 86% Aggregate
+- 📍 **Location:** Tiruchirappalli, Tamil Nadu, India
+- 💼 **Career Interest:** Data Analyst, Business Intelligence and Analytics
+- 🤖 **Areas of Interest:** Artificial Intelligence and Machine Learning
+- 🌱 **Currently Learning:** Advanced SQL, Python for Data Analytics, Power BI and DAX
+- 🚀 **Entrepreneurial Journey:** Co-building M&S Innovation Technologies
+- 🎯 **Career Goal:** To grow as a technology professional and contribute to meaningful, data-driven projects.
 
-## 🏆 Certifications & Job Simulations
+> "Every dataset tells a story. I believe in finding the insights that turn that story into meaningful decisions."
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+---
 
-### 📜 Certifications
-- 🟦 **Cisco — Data Analytics Essentials**
-- 🟩 **TCS iON Career Edge — AI Foundation**
-  <br/><sub>AI fundamentals, Generative AI, prompt engineering, responsible AI</sub>
-- 🟨 **TCS iON — Communication Skills**
-  <br/><sub>Professional verbal & non-verbal communication</sub>
-- 🟧 **TCS iON — Master Data Management for Beginners**
-  <br/><sub>Data governance fundamentals</sub>
-- 🟪 **MongoDB Basics**
+## 🛠️ Technical Skills
 
-</td>
-<td width="50%" valign="top">
+### Programming Languages
 
-### 💼 Job Simulations
-- 🔷 **GenAI Powered Data Analytics** — Forage × Tata Group
-  <br/><sub>EDA, AI-driven risk profiling, predictive analytics, business reporting</sub>
-- 🔶 **Data Analytics Job Simulation** — Forage × Deloitte
-  <br/><sub>Data analysis & forensic technology through business simulation tasks</sub>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,50:7aa2f7,100:1a1b27&height=2&width=1000" width="100%"/>
-
-## 💼 Featured Projects
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-### 🚲 Bike Sales Analytics Dashboard
-**Tools:** Excel · SQL · Python · Power BI
-
-**Problem:** Understand what drove revenue growth and margin trade-offs across product lines and regions.
-
-**Approach:**
-- Cleaned & structured **113,036 transactions** (2017–2021, 6 countries) in Python/Pandas
-- Aggregated by country, category, and customer segment using SQL & Power Query
-- Built a Power BI dashboard with DAX measures for YoY revenue, margin %, and segment share
-
-**Impact:**
-- 📈 Quantified **189% revenue growth** (2017→2021): $10.3M → $29.7M
-- 🚴 Found Bikes drove **73% of revenue** but only a **40% margin** vs **63%** for Accessories
-- 🎯 Just **2 of 17** sub-categories generated **64% of revenue** → supported a margin-focused product mix recommendation
-
-</td>
-<td width="50%" valign="top">
-
-### 🛒 Online Retail Sales Analysis Dashboard
-**Tools:** Excel · SQL · Tableau
-
-**Problem:** Identify revenue concentration and seasonality in UK online retail transactions.
-
-**Approach:**
-- Cleaned **530,104 transactions** (Dec 2010–Dec 2011, 4,338 customers, 3,922 products)
-- Removed **11,805 cancelled/invalid orders** (2.2%) in Excel/SQL
-- Built an interactive Tableau dashboard with Pareto and time-series views
-
-**Impact:**
-- 💰 Top **20% of SKUs** generated **79.4% of revenue**
-- 👥 Top **20% of customers** drove **74.6% of revenue** → case for a loyalty program
-- 📆 Seasonal spike from **£640K (June) → £1.5M (November)** → informed holiday stock planning
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🏬 Retail Store Performance Analysis Dashboard
-**Tools:** Excel · SQL · Power BI
-
-**Problem:** Compare sales and profit performance across multiple retail stores to flag top and bottom performers.
-
-**Approach:**
-- Aggregated store-level data in SQL
-- Built Power BI visuals ranking stores by revenue, margin, and category mix
-
-**Impact:**
-- 🏷️ Surfaced the lowest-performing stores relative to revenue and inventory/headcount spend
-- 📉 Flagged categories with the widest margin gap vs. the company average — clear candidates for review or reallocation
-
-</td>
-<td width="50%" valign="top">
-
-### 👥 HR Analytics Dashboard
-**Tools:** Excel · SQL · Power BI
-
-**Problem:** Understand attrition patterns across departments to support retention strategy.
-
-**Approach:**
-- Queried HR data with SQL (`GROUP BY`, window functions for tenure calculations)
-- Built an interactive Power BI dashboard with attrition-rate and headcount KPIs
-
-**Impact:**
-- 📊 Identified the highest-attrition department relative to the company average
-- ⏱️ Calculated average tenure before exit to support targeted retention action
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,50:7aa2f7,100:1a1b27&height=2&width=1000" width="100%"/>
-
-## ⚡ Data & Analytics Stack
-
-<div align="center">
-
-**Languages & Querying**
-
-<img src="https://skillicons.dev/icons?i=python,mysql" />
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-**BI & Visualization**
+### Data Analytics & Business Intelligence
 
+![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
-**Python Data Stack**
+### Python Data Ecosystem
 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-**Data Modeling & Query Tools**
+### Web Development
 
-![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB_Basics-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-**Tools**
+### Tools & Platforms
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-</div>
+---
 
-<br/>
+## 📊 Featured Projects
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,50:7aa2f7,100:1a1b27&height=2&width=1000" width="100%"/>
+### 1. Bike Sales Analytics Dashboard
 
-## 🧩 Core Competencies
+**Tools:** Excel | SQL | Python | Power BI
 
-| Domain | What I Do |
-|---|---|
-| **SQL** | `SELECT`, multi-table `JOIN`s, `GROUP BY`/`HAVING`, window functions (`RANK`, `LAG`), CTEs, query optimization |
-| **Python** | Data cleaning, EDA, aggregation, and visualization with Pandas, NumPy, and Matplotlib |
-| **Power BI** | Data modeling, DAX (calculated columns & measures), interactive KPI dashboards, Power Query |
-| **Tableau** | Interactive dashboards, calculated fields, parameters, filters & actions |
-| **Excel** | Pivot Tables/Charts, VLOOKUP/XLOOKUP, data cleaning, dashboarding |
-| **Business Reporting** | Translating raw analysis into quantified, decision-ready recommendations |
+- Analysed bike sales transactions across multiple years and regions.
+- Explored revenue trends, product categories and customer segments.
+- Developed interactive business intelligence dashboards.
+- Used analytical insights to understand sales and profitability patterns.
 
-<br/>
+### 2. Online Retail Sales Analysis
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,50:7aa2f7,100:1a1b27&height=2&width=1000" width="100%"/>
+**Tools:** Excel | SQL | Tableau
 
-## 📈 GitHub Metrics
+- Analysed online retail transaction data.
+- Explored customer purchasing behaviour and product performance.
+- Identified revenue concentration and seasonal sales patterns.
+- Created visual dashboards to communicate business insights.
+
+### 3. Retail Store Performance Analysis
+
+**Tools:** Excel | SQL | Power BI
+
+- Evaluated store-level sales and profit performance.
+- Compared product categories and business performance.
+- Developed KPI-based analytical dashboards.
+- Identified areas requiring business performance improvement.
+
+### 4. HR Analytics Dashboard
+
+**Tools:** Excel | SQL | Power BI
+
+- Explored employee data and workforce trends.
+- Analysed employee attrition across departments.
+- Created HR performance indicators and visual reports.
+- Presented insights to support employee retention analysis.
+
+### 5. Superstore Sales & Profit Analysis
+
+**Tools:** Excel | Data Analytics
+
+- Analysed 9,995 retail records.
+- Evaluated sales, profit, customer segments and product categories.
+- Identified Technology as the highest-sales category.
+- Examined profitability differences across product categories.
+
+### 6. Daikibo Industrial Telemetry Analysis
+
+**Tools:** Tableau | Data Analytics
+
+- Analysed industrial telemetry data from four factories.
+- Explored equipment health and operational downtime.
+- Created visual insights to understand equipment performance.
+- Used data storytelling to communicate operational findings.
+
+### 7. Customer Retention & Revenue Analytics
+
+**Tools:** Python | Jupyter Notebook | MySQL | SQL
+
+- Working on a customer churn analytics project.
+- Exploring customer behaviour and retention patterns.
+- Using SQL for data querying and Python for analysis.
+- Developing insights to understand customer churn and revenue trends.
+
+---
+
+## 🎓 Certifications & Professional Learning
+
+- Cisco – Data Analytics Essentials
+- Tata – Data Analytics Job Simulation
+- Tata – Generative AI Learning
+- Tata iON – AI Foundation
+- Tata iON – Communication Skills
+- Tata iON – Master Data Management
+- Deloitte – Data Analytics Job Simulation
+- MongoDB – MongoDB Basics
+
+---
+
+## 💼 Professional Experience
+
+### Virtual E-Card Designer – Frontend Development Internship
+
+**Organization:** LiveWire
+
+- Worked on a virtual e-card designer application.
+- Gained practical exposure to React.js.
+- Explored frontend development and user interface implementation.
+- Completed internship in February 2025.
+
+---
+
+## 🚀 Entrepreneurial Journey
+
+### M&S Innovation Technologies
+
+**Co-building an emerging IT services and digital solutions venture.**
+
+*Innovating Today. Building Tomorrow.*
+
+Exploring opportunities in:
+
+- Web Development
+- Application Development
+- UI/UX Design
+- Artificial Intelligence & Machine Learning
+- Automation Solutions
+- IT Consulting and Digital Services
+
+The journey is focused on learning, collaboration, innovation and creating practical technology solutions.
+
+---
+
+## 📚 Current Learning Goals
+
+- Strengthening SQL and advanced querying.
+- Improving Python programming and analytical skills.
+- Developing professional Power BI dashboards.
+- Learning advanced data modelling and DAX.
+- Exploring Artificial Intelligence and Machine Learning.
+- Building real-world end-to-end projects.
+- Improving problem-solving and technical communication.
+
+---
+
+## 📈 GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MabuSameera&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MabuSameera&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=c0caf5" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MabuSameera&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Statistics" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MabuSameera&theme=tokyonight&hide_border=true&background=1a1b27&ring=7aa2f7&fire=bb9af7&currStreakLabel=7aa2f7" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MabuSameera&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MabuSameera&theme=tokyo-night&hide_border=true&bg_color=1a1b27&color=7aa2f7&line=bb9af7&point=c0caf5" width="100%"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=MabuSameera&theme=tokyonight&no-frame=true&row=1&column=6" />
+<img width="70%" src="https://streak-stats.demolab.com?user=MabuSameera&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
-> 💡 **Note:** these widgets pull live from the GitHub API based on public activity — stats will fill in and grow as more repos, commits, and contributions are pushed to `github.com/MabuSameera`.
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,50:7aa2f7,100:1a1b27&height=2&width=1000" width="100%"/>
-
-## 🌱 Currently Exploring
-
-<div align="center">
-
-![Advanced SQL](https://img.shields.io/badge/-Advanced%20SQL-1a1b27?style=for-the-badge&logo=postgresql&logoColor=7aa2f7)
-![Statistics for Analytics](https://img.shields.io/badge/-Statistics%20for%20Analytics-1a1b27?style=for-the-badge&logo=numpy&logoColor=bb9af7)
-![A/B Testing](https://img.shields.io/badge/-A%2FB%20Testing-1a1b27?style=for-the-badge&logo=googleanalytics&logoColor=9ece6a)
-![ETL Fundamentals](https://img.shields.io/badge/-ETL%20Fundamentals-1a1b27?style=for-the-badge&logo=apacheairflow&logoColor=e0af68)
-![Storytelling with Data](https://img.shields.io/badge/-Storytelling%20with%20Data-1a1b27?style=for-the-badge&logo=tableau&logoColor=f7768e)
-![GenAI for Analytics](https://img.shields.io/badge/-GenAI%20for%20Analytics-1a1b27?style=for-the-badge&logo=openai&logoColor=7dcfff)
-
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,50:7aa2f7,100:1a1b27&height=2&width=1000" width="100%"/>
+---
 
 ## 🤝 Let's Connect
 
-<div align="center">
+I'm always interested in learning, collaborating, sharing ideas, and connecting with people in the technology and analytics community.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mabusameera-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mabusameera)
-[![GitHub](https://img.shields.io/badge/GitHub-MabuSameera-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MabuSameera)
-[![Gmail](https://img.shields.io/badge/Email-mabusameera.official-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mabusameera.official@gmail.com)
+- 📧 **Email:** [mabusameera.official@gmail.com](mailto:mabusameera.official@gmail.com)
+- 💻 **GitHub:** [github.com/MabuSameera](https://github.com/MabuSameera)
+- 💼 **LinkedIn:** Add your LinkedIn profile URL here.
 
-</div>
-
-<br/>
+---
 
 <div align="center">
 
-### 💬 "Data doesn't speak for itself — an analyst gives it a voice worth listening to."
+### ✨ Think. Analyse. Create. Innovate. ✨
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=120&section=footer" width="100%"/>
+*Building skills today for the opportunities of tomorrow.*
 
-<sub>Thanks for scrolling this far — <a href="mailto:mabusameera.official@gmail.com">let's talk data</a> ✨</sub>
+**Thanks for visiting my profile!**
+
+⭐ If you find my work interesting, feel free to explore my repositories and connect with me.
 
 </div>
+
