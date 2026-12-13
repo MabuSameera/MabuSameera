@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+\<div align="center">
 
 \<img src="[https://capsule-render.vercel.app/api?type=venom&height=240&color=0:090B1A,45:24144B,100:087E9B&text=MABU%20SAMEERA&fontColor=FFFFFF&fontSize=52&fontAlignY=42&desc=DATA%20%7C%20TECHNOLOGY%20%7C%20INNOVATION&descAlignY=62&animation=fadeIn&stroke=8B5CF6&strokeWidth=1](https://capsule-render.vercel.app/api?type=venom\&height=240\&color=0:090B1A,45:24144B,100:087E9B\&text=MABU%20SAMEERA\&fontColor=FFFFFF\&fontSize=52\&fontAlignY=42\&desc=DATA%20%7C%20TECHNOLOGY%20%7C%20INNOVATION\&descAlignY=62\&animation=fadeIn\&stroke=8B5CF6\&strokeWidth=1)" width="100%" alt="Mabu Sameera - Portfolio Banner" />
 
